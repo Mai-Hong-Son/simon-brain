@@ -2,7 +2,7 @@
 title: ok2ship-ai
 type: project
 status: active
-updated: 2026-11-05
+updated: 2026-11-13
 tags: [ok2ship, product, fastapi, react]
 sources: [~/Documents/products/ok2ship-ai]
 read_when: project:ok2ship-ai
@@ -39,7 +39,7 @@ The output of `scripts/compile-project.sh ok2ship-ai`, from the repo's ADRs; nev
 - **ADR 013** (accepted): Biểu đồ histogram: each native chart is judged on the cells it is drawn from, a bar being outside the curve where the curve over its width is under 1 % of its peak, fixed in code; rejected: reading the picture.
 - **ADR 014** (accepted): A Spec zone may hold rules instead of one criterion, the first rule whose conditions hold deciding a position, applied once or per row or column; rejected: fixed column lists per index, a fifth status for "Bỏ qua".
 - **ADR 015** (accepted): The report list loads every report and the grid filters, sorts and pages in the browser; rejected: server paging with a query parameter per filter.
-- **ADR 016** (accepted): A catalog node is soft-deleted with its subtree only once no live report is under it, its name locked while one is, every refusal linking the blockers; deleting a row also removes the parents it empties, up to the Project; rejected: hard delete, renaming under a report.
+- **ADR 016** (accepted): A catalog node is soft-deleted with its subtree only once no live report is under it, every refusal linking the blockers; deleting a row also removes the parents it empties, up to the Project; its name was locked while a report was under it until 2026-11-11, when a rename or code change was allowed, the reports below following it, and since 2026-11-13 only while none of them is approved; rejected: hard delete.
 - **ADR 017** (accepted): A Boxplot template is its own thing, pointing at no Rev or catalog node, and an export runs outside the request; within one column and Config every pair of boxes is compared, 20.0 % as printed being Bất thường; rejected: building the file inside the request, a dedicated worker, one Average per Build over its Lots.
 - **ADR 018** (accepted): Ảnh với % Black: % Black counted on each raw SEM photo at the threshold the sheet states (SEM 200 inside the pad, SEM 500 the whole photo), judged against the cell and a library limit; rejected: a mode of "Ảnh với Data".
 - **ADR 019** (accepted): Ảnh rõ nét, as reinstated: variance of the Laplacian, each photo against the median of the field's others, `manual` below a share of it set on the form, never `fail`; it replaces the first design, withdrawn, whose limits were fixed in code.
@@ -47,4 +47,5 @@ The output of `scripts/compile-project.sh ok2ship-ai`, from the repo's ADRs; nev
 - **ADR 021** (accepted): A Spec pair may be judged "Theo tỉ lệ": per range, the share of filled cells holding a value, against a limit in percent; rejected: a new check type, one share over every range, a fixed denominator of 100.
 - **ADR 022** (accepted): Read the account's status on every request and revoke its refresh tokens when it is deactivated, deleted, locked by wrong passwords or returned to Create; roles and permissions stay in the token; rejected: a shorter access token alone, Redis, a new "signed out" error code.
 - **ADR 023** (accepted): A report's step, result dot and approval gate are computed from points on the server (`reports/status.py`), each result storing its counts in four integer columns; approval only at "Chờ phê duyệt"; hand verification only where the machine could not conclude, never on a fault of the configuration or the system; rejected: summing `actual.rows` on each read, stubbed OCR for the count, recounting open reports on a field save, inferring a fault from the note.
+- **ADR 024** (proposed): A deleted report keeps its files for 60 days in a trash, restorable, and still holds what it points at; expiry or "Xoá vĩnh viễn" erases files first and the row after, marking the row unrestorable before the first file goes, an hourly thread doing the expiry; rejected: a status enum, a CronJob, keeping the erased row.
 <!-- adr-list:end -->

@@ -2,7 +2,7 @@
 title: Sơn
 type: entity
 status: stable
-updated: 2026-11-02
+updated: 2026-11-13
 tags: [user, preferences, standards]
 sources: [ai-company/.claude/agents (dev-frontend, dev-mobile), feedback memory 07-08/2026]
 read_when: always
@@ -67,7 +67,8 @@ From Sơn's direct feedback after agents fell short:
    an approved plan is not thereby a requirement someone raised — check each one against the
    reference before building it. (2026-09, [[ok2ship-ai]]: seven additions taken back out of two
    screens after the plan itself had said not to build them, and a viewer screen written and
-   closed unmerged.)
+   closed unmerged.) An illustration of a real document draws that document's real layout, with invented numbers — never an
+   invented layout (2026-11-13: a limit column the sheet does not have).
 5. **QA's screens speak QA's words, and carry no knob QA cannot reason about** — no σ, no "% đỉnh",
    no reference mean, no table of the technical numbers behind a verdict; a measured threshold is
    fixed in code, not a field setting. (2026-10-12, [[ok2ship-ai]]: four rounds trimming the

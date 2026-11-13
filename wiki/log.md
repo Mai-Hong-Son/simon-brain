@@ -86,3 +86,4 @@
 ## [2026-11-03] ingest | [[approval-gates]]: merge on Sơn's word naming the MRs, close-out at once | @claude-code
 ## [2026-11-03] ingest | [[approval-gates]]: a rename or comment change touching no outside name takes a short plan | @claude-code
 ## [2026-11-05] ingest | [[ok2ship-ai]] ADR 023 in the decision list; [[mektec-desoft]]: a stale kubeconfig token | @claude-code
+## [2026-11-13] ingest | [[ok2ship-ai]] ADR 016 amended, ADR 024 in the decision list; [[son]]: an illustration draws the real document's layout | @claude-code
