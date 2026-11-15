@@ -34,7 +34,9 @@ Owner of this system. Every agent working with Sơn needs these facts.
   outside the folders he tests on, so his dev server never reloads under him: with tiers, in
   `<root>/.claude/worktrees/<slug>/<tier>/`, where path rules still load ([[simon-platform]]). When
   that tree holds uncommitted work, do not switch it: serve the worktrees on other ports against a
-  copy of the database and give him that URL (2026-10-18). Side worktrees use a detached HEAD,
+  copy of the database and give him that URL (2026-10-18): made with `pg_dump` (`createdb -T` is
+  refused while he is connected), its `refresh_tokens` deleted and background jobs off; a case
+  that deletes files runs on servers of its own (2026-11-15). Side worktrees use a detached HEAD,
   never `main`, or the tree cannot go back (2026-10-31).
 - **One merge request per repo for a batch of work**, not a chain that has to be merged in order
   — every extra MR is manual work for him. Split by commit inside the MR; if branches must build

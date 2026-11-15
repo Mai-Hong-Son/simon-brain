@@ -29,8 +29,11 @@ project pages named.
 
 ## Human gates — never skipped
 
-- Never start implementing before the plan gate.
-- Every plan ends with "awaiting approval before execution".
+- Never start implementing before the plan gate — or, in a project whose flow puts the gate on its
+  design canvas ([[ok2ship-ai]] since 2026-11-15), before Sơn approves the case list and the canvas;
+  the plan then waits only for a migration that changes existing rows, an ADR, an outside
+  integration, or a contradiction with the canvas.
+- Every plan ends with "awaiting approval before execution", except under that canvas gate.
 - Tech research → report with a recommendation → Sơn approves adoption; stack deviation → ADR
   before code.
 - **Open design questions are resolved one at a time**, each with a recommended answer and one
