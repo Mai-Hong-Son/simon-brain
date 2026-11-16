@@ -15,4 +15,4 @@ One line per item. Delete the line when it closes — git keeps the history.
 
 ## Open items
 
-*(none)*
+- [2026-11-17] A daily digest of AI news (Claude, Codex, ai-devkit updates), as a scheduled agent: the sources and what to track are not chosen | waits on: Sơn | closed when: he names them, or drops the idea
