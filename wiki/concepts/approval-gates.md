@@ -2,7 +2,7 @@
 title: Approval gates & adversarial review
 type: concept
 status: stable
-updated: 2026-11-03
+updated: 2026-11-19
 tags: [process, review, quality]
 sources: [ai-company/CLAUDE.md (workflow + debate mechanism), ai-company/.claude/agents (orchestrator, qa-reviewer)]
 read_when: always
@@ -30,14 +30,14 @@ project pages named.
 ## Human gates — never skipped
 
 - Never start implementing before the plan gate — or, in a project whose flow puts the gate on its
-  design canvas ([[ok2ship-ai]] since 2026-11-15), before Sơn approves the case list and the canvas;
-  the plan then waits only for a migration that changes existing rows, an ADR, an outside
+  design canvas ([[ok2ship-ai]] since 2026-11-15), before Sơn approves the canvas, whose first board is the case list
+  (one gate since 2026-11-19), one session per feature; the plan then waits only for a migration that changes existing rows, an ADR, an outside
   integration, or a contradiction with the canvas.
 - Every plan ends with "awaiting approval before execution", except under that canvas gate.
 - Tech research → report with a recommendation → Sơn approves adoption; stack deviation → ADR
   before code.
-- **Open design questions are resolved one at a time**, each with a recommended answer and one
-  sentence of reasoning — a question without a stance offloads the design onto Sơn. Read the
+- **Open design questions are asked together in one message** (2026-11-19; one at a time before),
+  each with a recommended answer and one sentence of reasoning — a question without a stance offloads the design onto Sơn. Read the
   codebase and prior decisions before asking; never roll past an unresolved dependency.
 - **A screen no reference draws gets designs before the plan**: up to three genuinely different
   directions (reuse / extend / new; two if only two are sensible), main states and a one-line

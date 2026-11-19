@@ -9,7 +9,7 @@
 cd ~/Documents/simon-brain && ./setup.sh
 ```
 
-Brings in `project-init`, `project-retro`, `wrap-up`, `wiki-lint`, `module-map` (symlinks) + `~/.claude/CLAUDE.md`
+Brings in `project-init`, `project-retro`, `wrap-up`, `wiki-lint` (symlinks) + `~/.claude/CLAUDE.md`
 (global rules) + `~/Documents/{products,spikes}`. If `~/.claude/CLAUDE.md` already exists as a
 real file, delete it and re-run.
 
@@ -41,14 +41,11 @@ skill list, and exits having installed zero — no error, and still a closing "D
 | `dpearson2699/swift-ios-skills` | swift-language · swift-api-design-guidelines · swiftui-gestures · swiftui-uikit-interop · ios-simulator · debugging-instruments |
 | `callstackincubator/agent-skills` | react-native-best-practices · upgrading-react-native |
 | `vercel-labs/agent-skills` | vercel-react-native-skills (path: skills/react-native-skills) |
-| `obra/superpowers` | **only** systematic-debugging — then delete its upstream test fixtures (`CREATION-LOG.md`, `test-pressure-*.md`, `test-academic.md`); keep `SKILL.md` and the files it references |
 
-`module-map` used to sit in that last row. It now ships with simon-brain (`skills/module-map`,
-linked by §1): upstream's frontmatter is invalid YAML, so the CLI skips it — silently, one
-`⚠ Skipped` line buried in a hundred. See the Provenance note inside that file.
+`module-map` (simon-brain) and `obra/superpowers`' systematic-debugging were removed on 2026-11-19: never used.
 
-**Doing ok2ship only?** ok2ship-ai is FastAPI + React/TS, so §3 narrows to
-`systematic-debugging` — one skill, `ls ~/.claude/skills | wc -l` → 6 with §1.
+**Doing ok2ship only?** ok2ship-ai is FastAPI + React/TS, so §3 is skipped: `ls ~/.claude/skills | wc -l` → 4,
+from §1.
 The six swift-ios and three React Native ones wait until native-skline-chart starts.
 
 ## 4. Deliberately NOT installed — don't "helpfully" add them
@@ -75,7 +72,7 @@ that are not defaults (branching, commit-on-green, review before Sơn) now live 
 Count, don't skim — both known CLI failure modes end on a cheerful "Done!":
 
 ```bash
-ls ~/.claude/skills | wc -l   # 5 from §1 + one per §3 skill installed (all of §3 → 15)
+ls ~/.claude/skills | wc -l   # 4 from §1 + one per §3 skill installed (all of §3 → 13)
 ls ~/.claude/skills           # eyeball the names against §1 + §3
 ```
 

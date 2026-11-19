@@ -2,7 +2,7 @@
 title: Sơn
 type: entity
 status: stable
-updated: 2026-11-13
+updated: 2026-11-19
 tags: [user, preferences, standards]
 sources: [ai-company/.claude/agents (dev-frontend, dev-mobile), feedback memory 07-08/2026]
 read_when: always
@@ -26,6 +26,9 @@ Owner of this system. Every agent working with Sơn needs these facts.
 - Reads **Vietnamese** faster: all discussion, reports, plans → Vietnamese.
   Everything committed to a repo → English (operative rule: `config/global-rules.md`, loaded into every session).
 - Small sequential steps → stop and report → approval → next step.
+- **Every run of a process step goes the same way**, so he can follow and control it: the mechanical
+  part is a script, a delegated part an agent with a fixed brief, and a check gates the next step;
+  never a fresh line of reasoning each time (2026-11-19, [[ok2ship-ai]]'s `flow.py`).
 - **He tests on the machine's own dev server, which reads the working tree — so switching branch
   changes what he is looking at, without telling him** (2026-09-28: a whole test round of his
   spent on a branch that did not carry the change). Say which branch `localhost` is on every time
