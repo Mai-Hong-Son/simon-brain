@@ -2,7 +2,7 @@
 title: Mektec & Desoft
 type: entity
 status: active
-updated: 2026-11-05
+updated: 2026-11-24
 tags: [client, vendor, ok2ship]
 sources: [~/Documents/products/ok2ship-ai/CLAUDE.md, ~/Documents/products/ok2ship-ai/docs/decisions/002, 004]
 read_when: project:ok2ship-ai
@@ -51,6 +51,8 @@ cluster, and a hand edit is erased by the next `helm upgrade`.
 - Postgres is reachable only through the cluster: `kubectl -n ok2ship port-forward
   ok2ship-postgres-0 5434:5432`, credentials in the `ok2ship-postgres` Secret — read-only in the
   client, since that account is the app's own superuser and a hand edit leaves no `audit_log`.
+  This machine has no `psql`: read through SQLAlchemy in the product's `backend/.venv`, the
+  transaction opened with `SET TRANSACTION READ ONLY` (2026-11-24).
 - **MinIO `pre-prod` is shared with `pre-nwris` and sits on one Longhorn replica.** After node2's
   fault (2026-10-03) it served 503s from a read-only, I/O-erroring mount while Longhorn said
   "healthy" — check with `ls` and `/proc/mounts` inside the pod. Fixed by a Longhorn snapshot, then
