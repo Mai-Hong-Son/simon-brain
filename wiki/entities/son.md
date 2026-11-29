@@ -2,7 +2,7 @@
 title: Sơn
 type: entity
 status: stable
-updated: 2026-11-19
+updated: 2026-11-29
 tags: [user, preferences, standards]
 sources: [ai-company/.claude/agents (dev-frontend, dev-mobile), feedback memory 07-08/2026]
 read_when: always
@@ -80,3 +80,6 @@ From Sơn's direct feedback after agents fell short:
    histogram result.)
 6. **Before proposing a fix's scope, find every reader and writer of what it changes; mark what
    you did not check "chưa kiểm"** (2026-10-29, [[ok2ship-ai]]: a hidden sheet still counted as Lỗi).
+7. **A red check is diagnosed before any way past it is proposed**: reproduce each failure and name its cause; a
+   guess ("the machine is loaded") with a retry or `--no-verify` attached hands the diagnosis to Sơn (2026-11-29,
+   [[ok2ship-ai]]: four reproductions named four broken tests the guess had called load).

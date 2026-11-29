@@ -91,3 +91,4 @@
 ## [2026-11-17] ingest | [[ok2ship-ai]] ADR 025 in the decision list | @claude-code
 ## [2026-11-19] ingest | [[approval-gates]]: one canvas gate, questions asked together, one session per feature; [[son]]: every run of a step goes the same way; skill module-map removed, systematic-debugging uninstalled | @claude-code
 ## [2026-11-24] ingest | [[mektec-desoft]]: reading the cluster Postgres without psql; ok2ship-ai lessons of approval-fixes go to the repo (docs PR #140) | @claude-code
+## [2026-11-29] ingest | [[son]]: a red check is diagnosed before any way past it is proposed; ok2ship-ai lessons of sheet-required-removal go to the repo | @claude-code
