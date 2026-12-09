@@ -2,7 +2,7 @@
 title: Mektec & Desoft
 type: entity
 status: active
-updated: 2026-11-24
+updated: 2026-12-09
 tags: [client, vendor, ok2ship]
 sources: [~/Documents/products/ok2ship-ai/CLAUDE.md, ~/Documents/products/ok2ship-ai/docs/decisions/002, 004]
 read_when: project:ok2ship-ai
@@ -66,6 +66,15 @@ cluster, and a hand edit is erased by the next `helm upgrade`.
   — git refuses a value with a newline, and a retry without the description creates the MR with no
   body. The local `glab` token has `api` scope (checked 2026-11-03), so a description can be
   added afterwards (`glab mr update`) and an MR merged (ok2ship-ai's `/merge`).
+
+## Mektec's factory cluster — production since 2026-12-08
+
+Not Desoft's: no CI deploy, no laptop access. Sơn reaches it through UltraViewer on a factory PC
+(no local admin, so no `hosts` edits), then SSH as root to node1. RKE2 on AlmaLinux 9.9 with
+SELinux enforcing: a container reading host logs needs `spc_t` (`rke_logreader_t` does not exist
+there). Lễ's scripts on node1 rebuild the backend Secret and the logging stack on every run, so a
+hand patch on the cluster is lost: change the script. Images come through Harbor (`SYNC_TAGS`).
+Updating it, reading its errors and what is open: ok2ship-ai `docs/reference/factory-production.md`.
 
 ## Working with the BA
 
