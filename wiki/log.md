@@ -94,3 +94,4 @@
 ## [2026-11-29] ingest | [[son]]: a red check is diagnosed before any way past it is proposed; ok2ship-ai lessons of sheet-required-removal go to the repo | @claude-code
 ## [2026-12-06] ingest | [[ok2ship-ai]]: ADR list recompiled (ADR 007: a swap Fails only on a picture of ≥80 px a number); lessons of photo-small-and-unpaired and the DESOFT link go to the repo | @claude-code
 ## [2026-12-09] ingest | [[mektec-desoft]]: the factory production cluster (access, SELinux spc_t, scripts re-apply hand patches, Harbor); ok2ship-ai factory runbook and a lesson go to the repo | @claude-code
+## [2026-12-16] ingest | [[ok2ship-ai]]: ADR list recompiled (ADR 013: the factory's histogram shape rules replace the 1 % curve floor); lessons of histogram-shape-rules go to the repo | @claude-code
