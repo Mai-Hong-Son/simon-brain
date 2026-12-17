@@ -2,7 +2,7 @@
 title: ok2ship-ai
 type: project
 status: active
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [ok2ship, product, fastapi, react]
 sources: [~/Documents/products/ok2ship-ai]
 read_when: project:ok2ship-ai
@@ -34,7 +34,7 @@ The output of `scripts/compile-project.sh ok2ship-ai`, from the repo's ADRs; nev
 - **ADR 008** (accepted): One library of criteria, each snapshotted when a run starts; a parameter names the sheet it applies to, NULL meaning every sheet; rejected: resolving on display.
 - **ADR 009** (accepted): A report chooses its Template, and any number of Revs of a Mã tài liệu may be Active; rejected: keeping a scope and adding a manual override.
 - **ADR 010** (accepted): A run covers one field, one hạng mục or the whole report, per field the newest run covering it answers, and a stopped run keeps the verdicts it reached; rejected: latest run only.
-- **ADR 011** (accepted): Biểu đồ lực: chart i against force cell i, U-max is the machine's blue dot, the scale is read per chart by OCR, a printed peak is told by the curve meeting the top line; rejected: the curve's own top, a fixed scale, a chart-to-table or local vision model.
+- **ADR 011** (accepted): Biểu đồ lực: chart i against force cell i, U-max is the machine's blue dot, the scale is read per chart by OCR, a printed peak is told by the curve meeting the top line, an Fmax chart by its blue curve and its printed Fmax, and the printed lot may be held to a cell; rejected: the curve's own top, a fixed scale, a chart-to-table or local vision model.
 - **ADR 012** (accepted): Void X-ray: pins from the machine's frames, each label cut out and read alone by PP-OCRv6, a pass only when every reading agrees; "Đo bọt khí" holds every pin to its print within ±2 points, an unmeasurable pin Manual; rejected: whole-picture OCR.
 - **ADR 013** (accepted): Biểu đồ histogram: each native chart is judged on the cells it is drawn from: its frame, curve, limits and Max/Min, then the bars by the factory's shape rules (no clusters split by a gap, no comb, no two peaks; amendment 2026-12-16, replacing the 1 % curve floor), their numbers fixed in code; rejected: reading the picture.
 - **ADR 014** (accepted): A Spec zone may hold rules instead of one criterion, the first rule whose conditions hold deciding a position, applied once or per row or column; rejected: fixed column lists per index, a fifth status for "Bỏ qua".
