@@ -96,3 +96,4 @@
 ## [2026-12-09] ingest | [[mektec-desoft]]: the factory production cluster (access, SELinux spc_t, scripts re-apply hand patches, Harbor); ok2ship-ai factory runbook and a lesson go to the repo | @claude-code
 ## [2026-12-16] ingest | [[ok2ship-ai]]: ADR list recompiled (ADR 013: the factory's histogram shape rules replace the 1 % curve floor); lessons of histogram-shape-rules go to the repo | @claude-code
 ## [2026-12-17] ingest | [[ok2ship-ai]]: ADR list recompiled (ADR 011: the Un-mating test's Fmax chart and the printed lot, Hiệp); two lessons and a cite-moving tool go to the repo | @claude-code
+## [2026-12-19] ingest | [[ok2ship-ai]]: lesson of black-ratio-drawing (SSH keepalive for the long backend pre-push) goes to the repo, docs #206 | @claude-code
